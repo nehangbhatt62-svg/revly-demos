@@ -3003,7 +3003,7 @@
     ]
   },
   {
-    "name": "Aunty Peg’s",
+    "name": "Aunty Peg\u2019s",
     "city": "Melbourne, VIC",
     "cc": "AU",
     "region": "au",
@@ -4245,7 +4245,7 @@
     ]
   },
   {
-    "name": "La Tête",
+    "name": "La T\u00eate",
     "cc": "ZA",
     "city": "Cape Town",
     "niche": "restaurant",
@@ -6124,7 +6124,7 @@
     ]
   },
   {
-    "name": "Café Frank",
+    "name": "Caf\u00e9 Frank",
     "city": "Cape Town, South Africa",
     "cc": "ZA",
     "region": "mea",
@@ -6177,7 +6177,7 @@
     ]
   },
   {
-    "name": "The Creamery Café Newlands",
+    "name": "The Creamery Caf\u00e9 Newlands",
     "city": "Cape Town, South Africa",
     "cc": "ZA",
     "region": "mea",
@@ -6301,7 +6301,7 @@
     ]
   },
   {
-    "name": "Nü",
+    "name": "N\u00fc",
     "city": "Cape Town, South Africa",
     "cc": "ZA",
     "region": "mea",
@@ -6312,7 +6312,7 @@
     ]
   },
   {
-    "name": "Nü Health Food",
+    "name": "N\u00fc Health Food",
     "city": "Cape Town, South Africa",
     "cc": "ZA",
     "region": "mea",
@@ -6367,7 +6367,7 @@
     ]
   },
   {
-    "name": "Lion’s Bread",
+    "name": "Lion\u2019s Bread",
     "city": "Cape Town, South Africa",
     "cc": "ZA",
     "region": "mea",
@@ -6841,7 +6841,7 @@
     ]
   },
   {
-    "name": "Wooden Spoon Café & Bakery",
+    "name": "Wooden Spoon Caf\u00e9 & Bakery",
     "city": "Denver, USA",
     "cc": "US",
     "region": "us",
@@ -10154,6 +10154,166 @@
     "urls": [
       "https://www.terrarestaurant.co.za/",
       "https://terrarestaurant.co.za/"
+    ]
+  },
+  {
+    "name": "Buddies Coffee",
+    "city": "New York, NY",
+    "cc": "US",
+    "region": "us",
+    "niche": "coffee_shop",
+    "urls": [
+      "https://buddiescoffeenyc.com/"
+    ]
+  },
+  {
+    "name": "Drip Drop Cafe",
+    "city": "New York, NY",
+    "cc": "US",
+    "region": "us",
+    "niche": "coffee_shop",
+    "urls": [
+      "https://www.dripdrop.nyc/",
+      "https://www.dripdrop.nyc/contact"
+    ]
+  },
+  {
+    "name": "Grind NYC Coffee Shop",
+    "city": "New York, NY",
+    "cc": "US",
+    "region": "us",
+    "niche": "coffee_shop",
+    "urls": [
+      "https://grindnyc.com/",
+      "https://grindnyc.com/contact"
+    ]
+  },
+  {
+    "name": "Proof Bakery",
+    "city": "Los Angeles, CA",
+    "cc": "US",
+    "region": "us",
+    "niche": "bakery",
+    "urls": [
+      "https://proofbakery.com/",
+      "https://proofbakery.com/contact"
+    ]
+  },
+  {
+    "name": "Sidecar Doughnuts",
+    "city": "Los Angeles, CA",
+    "cc": "US",
+    "region": "us",
+    "niche": "dessert_shop",
+    "urls": [
+      "https://sidecardoughnuts.com/",
+      "https://sidecardoughnuts.com/contact"
+    ]
+  },
+  {
+    "name": "Kapej Coffee Roasters",
+    "city": "Chicago, IL",
+    "cc": "US",
+    "region": "us",
+    "niche": "coffee_roaster",
+    "urls": [
+      "https://www.kapejcoffee.com/",
+      "https://www.kapejcoffee.com/contact-us"
+    ]
+  },
+  {
+    "name": "Aura Coffee & Roastery",
+    "city": "Chicago, IL",
+    "cc": "US",
+    "region": "us",
+    "niche": "coffee_roaster",
+    "urls": [
+      "https://www.auracoffeeandroastery.com/"
+    ]
+  },
+  {
+    "name": "Bang Bang Pie & Biscuits",
+    "city": "Chicago, IL",
+    "cc": "US",
+    "region": "us",
+    "niche": "bakery",
+    "urls": [
+      "https://bangbangpie.com/",
+      "https://bangbangpie.com/about"
+    ]
+  },
+  {
+    "name": "Lost Larson",
+    "city": "Chicago, IL",
+    "cc": "US",
+    "region": "us",
+    "niche": "bakery",
+    "urls": [
+      "https://lostlarson.com/",
+      "https://lostlarson.com/contact-us"
+    ]
+  },
+  {
+    "name": "Sour Duck Market",
+    "city": "Austin, TX",
+    "cc": "US",
+    "region": "us",
+    "niche": "bakery",
+    "urls": [
+      "https://sourduckmarket.com/",
+      "https://sourduckmarket.com/about"
+    ]
+  },
+  {
+    "name": "Batch Craft Colab",
+    "city": "Austin, TX",
+    "cc": "US",
+    "region": "us",
+    "niche": "bakery",
+    "urls": [
+      "https://batchatx.com/"
+    ]
+  },
+  {
+    "name": "Overcast Coffee",
+    "city": "Seattle, WA",
+    "cc": "US",
+    "region": "us",
+    "niche": "coffee_shop",
+    "urls": [
+      "https://www.overcastcoffee.co/"
+    ]
+  },
+  {
+    "name": "Ben's Bread Co",
+    "city": "Seattle, WA",
+    "cc": "US",
+    "region": "us",
+    "niche": "bakery",
+    "urls": [
+      "https://www.bensbread.com/",
+      "https://www.bensbread.com/contact"
+    ]
+  },
+  {
+    "name": "Sea Wolf Bakers",
+    "city": "Seattle, WA",
+    "cc": "US",
+    "region": "us",
+    "niche": "bakery",
+    "urls": [
+      "https://seawolfbakers.com/",
+      "https://seawolfbakers.com/contact"
+    ]
+  },
+  {
+    "name": "Roast Coffee Bar",
+    "city": "Denver, CO",
+    "cc": "US",
+    "region": "us",
+    "niche": "coffee_shop",
+    "urls": [
+      "https://www.roastcoffeebardenver.com/"
     ]
   }
 ]
